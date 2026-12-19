@@ -1,34 +1,44 @@
-<h2 align="center">He who fights with monsters should see to it that he does not become a monster himself. </h2>
+<div align="center">
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-Threat%20Hunter-1a1a1a?style=flat-square&logo=shield" alt="Threat Hunter">
-  <img src="https://img.shields.io/badge/-Reverse%20Engineer-1a1a1a?style=flat-square&logo=code" alt="Reverse Engineer">
-  <img src="https://img.shields.io/badge/-CTF%20Player-1a1a1a?style=flat-square&logo=flag" alt="CTF Player">
-</p>
+### 0xVyper
 
-<p align="center">
-  Analyzing threats, dissecting malware, and securing the digital frontier. 
-</p>
+<sub><i>He who fights with monsters should see to it that he does not become a monster himself.</i></sub>
 
----
+<br>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/-IDA%20Pro-1a1a1a?style=flat-square" alt="IDA Pro">
-  <img src="https://img.shields.io/badge/-Python-1a1a1a?style=flat-square&logo=python" alt="Python">
-   <img src="https://img.shields.io/badge/-Golang-1a1a1a?style=flat-square&logo=Go" alt="Golang">
-     <img src="https://img.shields.io/badge/-Rust-1a1a1a?style=flat-square&logo=Rust" alt="Rust">
-  <p align="center">
-  <img src="https://img.shields.io/badge/-Solana-1a1a1a?style=flat-square&logo=Solana" alt="Solana">
-  <img src="https://img.shields.io/badge/-Solidity-1a1a1a?style=flat-square&logo=Solidity" alt="Solidity">
-  </p>
-</p>
+`vulnerability research` · `offensive security` · `coordinated disclosure`
 
+<br>
 
+[![duality.zip](https://img.shields.io/badge/duality.zip-portfolio-8b0000?style=flat-square&labelColor=0d0d0d)](https://duality.zip)
+[![HackerOne](https://img.shields.io/badge/hackerone-0xvyper-8b0000?style=flat-square&logo=hackerone&logoColor=white&labelColor=0d0d0d)](https://hackerone.com/0xvyper)
+[![CVE](https://img.shields.io/badge/CVE-2021--48030-8b0000?style=flat-square&labelColor=0d0d0d)](https://www.vulncheck.com/advisories/http-server-spa-1.0.0-through-1.3.0-unauthenticated-path-traversal-via-server-js)
 
+</div>
 
-<img src="114021347-e3c48b80-9870-11eb-8bc8-998bf39b4d0d.png" />
+<br>
 
+```
+$ whoami
+breaking things to understand them, then writing down how to catch it.
+```
 
+#### disclosures
 
+| id | target | class | |
+|---|---|---|---|
+| **CVE-2021-48030** | `http-server-spa` (npm) | path traversal · CWE-22 | [advisory](https://www.vulncheck.com/advisories/http-server-spa-1.0.0-through-1.3.0-unauthenticated-path-traversal-via-server-js) · [poc](https://github.com/0xVyper/CVE-2021-48030-PoC) |
+| CVE-2026-151070 | `php` mysqlnd | SQLi escaping bypass · n-day PoC | [poc](https://github.com/0xVyper/CVE-2026-151070-PoC) |
+| — | 15 reports | code generators, frameworks, libraries, infra | under embargo |
 
----
+#### tooling
+
+- [**Mihra**](https://github.com/0xVyper/Mihra) — zero-trust command channel + read-only Linux hiding audit (LD_PRELOAD, hidden PIDs, eBPF/ftrace rootkits)
+
+#### stack
+
+<img src="https://skillicons.dev/icons?i=go,python,c,ts,linux,docker,bash&theme=dark&perline=7" height="32">
+
+<br>
+
+<sub>writeups and papers at <a href="https://duality.zip">duality.zip</a> · nothing unpatched is published before the vendor's fix</sub>
