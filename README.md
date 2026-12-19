@@ -1,44 +1,27 @@
-<div align="center">
+<a href="https://duality.zip"><img src="assets/header.svg" width="100%" alt="0xVyper — vulnerability research · offensive security · coordinated disclosure"></a>
 
-### 0xVyper
-
-<sub><i>He who fights with monsters should see to it that he does not become a monster himself.</i></sub>
+<img src="assets/stats.svg" width="100%" alt="1 CVE published · 15 reports in coordinated disclosure · 4 via Microsoft MSRC · 3 GitHub advisories">
 
 <br>
 
-`vulnerability research` · `offensive security` · `coordinated disclosure`
+<sub><code>01 —</code> <b>DISCLOSURES</b> &nbsp;<sup>脆弱性報告</sup></sub>
 
-<br>
+| | | | |
+|:--|:--|:--|--:|
+| `CVE-2021-48030` | **http-server-spa** · npm | unauthenticated path traversal · CWE-22 | [advisory ↗](https://www.vulncheck.com/advisories/http-server-spa-1.0.0-through-1.3.0-unauthenticated-path-traversal-via-server-js) &nbsp; [poc ↗](https://github.com/0xVyper/CVE-2021-48030-PoC) |
+| `CVE-2026-151070` | **php** · mysqlnd | gb18030 escaping bypass → SQLi · n-day | [poc ↗](https://github.com/0xVyper/CVE-2026-151070-PoC) |
+| `· · · · · · · ·` | 15 reports | code generators · frameworks · libraries · infra | <sub>under embargo</sub> |
 
-[![duality.zip](https://img.shields.io/badge/duality.zip-portfolio-8b0000?style=flat-square&labelColor=0d0d0d)](https://duality.zip)
-[![HackerOne](https://img.shields.io/badge/hackerone-0xvyper-8b0000?style=flat-square&logo=hackerone&logoColor=white&labelColor=0d0d0d)](https://hackerone.com/0xvyper)
-[![CVE](https://img.shields.io/badge/CVE-2021--48030-8b0000?style=flat-square&labelColor=0d0d0d)](https://www.vulncheck.com/advisories/http-server-spa-1.0.0-through-1.3.0-unauthenticated-path-traversal-via-server-js)
+<sub><code>02 —</code> <b>TOOLING</b> &nbsp;<sup>能力</sup></sub>
 
-</div>
+| | |
+|:--|:--|
+| [**Mihra**](https://github.com/0xVyper/Mihra) | zero-trust command channel + read-only Linux hiding audit — LD_PRELOAD, hidden PIDs, eBPF / ftrace rootkits |
 
-<br>
+<sub><code>03 —</code> <b>STACK</b> &nbsp;<sup>基盤</sup></sub>
 
-```
-$ whoami
-breaking things to understand them, then writing down how to catch it.
-```
+<img src="https://skillicons.dev/icons?i=go,python,c,ts,linux,docker,bash&theme=dark" height="28">
 
-#### disclosures
+<br><br>
 
-| id | target | class | |
-|---|---|---|---|
-| **CVE-2021-48030** | `http-server-spa` (npm) | path traversal · CWE-22 | [advisory](https://www.vulncheck.com/advisories/http-server-spa-1.0.0-through-1.3.0-unauthenticated-path-traversal-via-server-js) · [poc](https://github.com/0xVyper/CVE-2021-48030-PoC) |
-| CVE-2026-151070 | `php` mysqlnd | SQLi escaping bypass · n-day PoC | [poc](https://github.com/0xVyper/CVE-2026-151070-PoC) |
-| — | 15 reports | code generators, frameworks, libraries, infra | under embargo |
-
-#### tooling
-
-- [**Mihra**](https://github.com/0xVyper/Mihra) — zero-trust command channel + read-only Linux hiding audit (LD_PRELOAD, hidden PIDs, eBPF/ftrace rootkits)
-
-#### stack
-
-<img src="https://skillicons.dev/icons?i=go,python,c,ts,linux,docker,bash&theme=dark&perline=7" height="32">
-
-<br>
-
-<sub>writeups and papers at <a href="https://duality.zip">duality.zip</a> · nothing unpatched is published before the vendor's fix</sub>
+<p align="right"><sub><a href="https://duality.zip">duality.zip</a> &nbsp;·&nbsp; <a href="https://hackerone.com/0xvyper">hackerone</a> &nbsp;·&nbsp; nothing unpatched is published before the vendor's fix</sub></p>
