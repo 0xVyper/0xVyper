@@ -24,4 +24,4 @@
 
 <br><br>
 
-<p align="right"><sub><a href="https://duality.zip">duality.zip</a> &nbsp;·&nbsp; <a href="https://hackerone.com/0xvyper">hackerone</a> &nbsp;·&nbsp; nothing unpatched is published before the vendor's fix</sub></p>
+<p align="right"><sub><a href="https://duality.zip">duality.zip</a> &nbsp;·&nbsp; <a href="https://hackerone.com/0xvyper">hackerone</a></sub></p>
