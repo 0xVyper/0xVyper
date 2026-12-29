@@ -1,11 +1,4 @@
-<p align="center">
-  <a href="https://duality.zip">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/ouroboros-dark.png">
-      <img src="assets/ouroboros-light.png" width="200" alt="ouroboros">
-    </picture>
-  </a>
-</p>
+<a href="https://duality.zip"><img src="assets/banner.png" width="100%" alt="ouroboros"></a>
 
 <p align="center"><b>0xVyper</b><br><sub>vulnerability research · offensive security · coordinated disclosure</sub></p>
 
@@ -33,4 +26,8 @@
 
 <br>
 
+<p align="center"><img src="assets/strike.jpg" width="180" alt="viper strike"></p>
+
 <p align="center"><sub><a href="https://duality.zip">duality.zip</a> &nbsp;·&nbsp; <a href="https://hackerone.com/0xvyper">hackerone</a></sub></p>
+
+<p align="center"><sub>ouroboros: <a href="https://commons.wikimedia.org/wiki/File:Ouroboros-Zanaq_00.svg">Zanaq</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, recolored</sub></p>
