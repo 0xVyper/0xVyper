@@ -1,10 +1,19 @@
-<a href="https://duality.zip"><img src="assets/header.svg" width="100%" alt="0xVyper — vulnerability research · offensive security · coordinated disclosure"></a>
+<p align="center">
+  <a href="https://duality.zip">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/ouroboros-dark.png">
+      <img src="assets/ouroboros-light.png" width="200" alt="ouroboros">
+    </picture>
+  </a>
+</p>
 
-<img src="assets/stats.svg" width="100%" alt="1 CVE published · 15 reports in coordinated disclosure · 4 via Microsoft MSRC · 3 GitHub advisories">
+<p align="center"><b>0xVyper</b><br><sub>vulnerability research · offensive security · coordinated disclosure</sub></p>
+
+<p align="center"><sub>1 CVE published &nbsp;·&nbsp; 15 reports in coordinated disclosure &nbsp;·&nbsp; 4 via Microsoft MSRC &nbsp;·&nbsp; 3 GitHub advisories</sub></p>
 
 <br>
 
-<sub><code>01 —</code> <b>DISCLOSURES</b> &nbsp;<sup>脆弱性報告</sup></sub>
+<sub><b>DISCLOSURES</b></sub>
 
 | | | | |
 |:--|:--|:--|--:|
@@ -12,16 +21,16 @@
 | `CVE-2026-151070` | **php** · mysqlnd | gb18030 escaping bypass → SQLi · n-day | [poc ↗](https://github.com/0xVyper/CVE-2026-151070-PoC) |
 | `· · · · · · · ·` | 15 reports | code generators · frameworks · libraries · infra | <sub>under embargo</sub> |
 
-<sub><code>02 —</code> <b>TOOLING</b> &nbsp;<sup>能力</sup></sub>
+<sub><b>TOOLING</b></sub>
 
 | | |
 |:--|:--|
 | [**Mihra**](https://github.com/0xVyper/Mihra) | zero-trust command channel + read-only Linux hiding audit — LD_PRELOAD, hidden PIDs, eBPF / ftrace rootkits |
 
-<sub><code>03 —</code> <b>STACK</b> &nbsp;<sup>基盤</sup></sub>
+<sub><b>STACK</b></sub>
 
-<img src="https://skillicons.dev/icons?i=go,python,c,ts,linux,docker,bash&theme=dark" height="28">
+`go` · `python` · `c` · `typescript` · `linux` · `docker` · `bash`
 
-<br><br>
+<br>
 
-<p align="right"><sub><a href="https://duality.zip">duality.zip</a> &nbsp;·&nbsp; <a href="https://hackerone.com/0xvyper">hackerone</a></sub></p>
+<p align="center"><sub><a href="https://duality.zip">duality.zip</a> &nbsp;·&nbsp; <a href="https://hackerone.com/0xvyper">hackerone</a></sub></p>
