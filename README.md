@@ -1,4 +1,4 @@
-<a href="https://duality.zip"><img src="assets/banner.png" width="100%" alt="ouroboros"></a>
+<p align="center"><a href="https://duality.zip"><img src="assets/strike.jpg" width="180" alt="viper strike"></a></p>
 
 <p align="center"><b>0xVyper</b><br><sub>vulnerability research · offensive security · coordinated disclosure</sub></p>
 
@@ -26,7 +26,7 @@
 
 <br>
 
-<p align="center"><img src="assets/strike.jpg" width="180" alt="viper strike"></p>
 
 <p align="center"><sub><a href="https://duality.zip">duality.zip</a> &nbsp;·&nbsp; <a href="https://hackerone.com/0xvyper">hackerone</a></sub></p>
 
+<img src="114021347-e3c48b80-9870-11eb-8bc8-998bf39b4d0d.png" width="100%" alt="You should have used TypeScript...">
