@@ -30,4 +30,3 @@
 
 <p align="center"><sub><a href="https://duality.zip">duality.zip</a> &nbsp;·&nbsp; <a href="https://hackerone.com/0xvyper">hackerone</a></sub></p>
 
-<p align="center"><sub>ouroboros: <a href="https://commons.wikimedia.org/wiki/File:Ouroboros-Zanaq_00.svg">Zanaq</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, recolored</sub></p>
