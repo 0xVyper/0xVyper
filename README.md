@@ -20,6 +20,9 @@
 | | |
 |:--|:--|
 | [**Mihra**](https://github.com/0xVyper/Mihra) | zero-trust command channel + read-only Linux hiding audit — LD_PRELOAD, hidden PIDs, eBPF / ftrace rootkits |
+| [**mirage**](https://github.com/0xVyper/mirage) | stateful decoy of a pentest-management SaaS — canary tokens and rabbit holes for watching scanners and attackers |
+| [**Compass**](https://github.com/0xVyper/Compass) | terminal UI for free LLM providers |
+| [**kintsugi**](https://github.com/0xVyper/kintsugi) | local dashboard for AI-run pentest / code-review / IR — tasks, commands, evidence, proven findings, graph, redacted credentials, report |
 
 <sub><b>STACK</b></sub>
 
