@@ -12,6 +12,7 @@
 |:--|:--|:--|--:|
 | `CVE-2021-48030` | **http-server-spa** · npm | unauthenticated path traversal · CWE-22 | [advisory ↗](https://www.vulncheck.com/advisories/http-server-spa-1.0.0-through-1.3.0-unauthenticated-path-traversal-via-server-js) &nbsp; [poc ↗](https://github.com/0xVyper/CVE-2021-48030-PoC) |
 | `CVE-2026-151070` | **php** · mysqlnd | gb18030 escaping bypass → SQLi · n-day | [poc ↗](https://github.com/0xVyper/CVE-2026-151070-PoC) |
+| `CVE-2026-136270` | **glibc** · OUTPUT_CHARSET | UTF-7 setuid format string → local root · n-day | [writeup ↗](https://duality.zip/papers/cve-2026-136270/) |
 | `· · · · · · · ·` | 15 reports | code generators · frameworks · libraries · infra | <sub>under embargo</sub> |
 
 <sub><b>TOOLING</b></sub>
